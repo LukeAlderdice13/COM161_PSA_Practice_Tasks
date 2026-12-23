@@ -1,0 +1,16 @@
+def T1(n):
+    return 0.0045 * (n ** 3)
+
+
+def T2(n):
+    return 0.36 * (n ** 2) + 0.15 * n
+
+
+def main():
+    n = 1
+    while T2(n) >= T1(n):
+        n += 1
+
+    print(f"The smallest positive integer n for which A2 is faster is {n: .4f}.")
+
+main()
